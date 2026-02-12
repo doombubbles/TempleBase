@@ -17,14 +17,14 @@ public class Support4 : TempleBaseSacAttack
         yield return GetSacrificeEffect(SunTemple, 30001).GetDescendant<RangeSupportModel>().FixedSacSupport();
         if (TempleBaseMod.NerfedIncome)
         {
-            yield return GetSacrificeEffect(SunTemple, 25001).GetDescendant<PerRoundCashBonusTowerModel>().Duplicate();
+            yield return GetSacrificeEffect(SunTemple, 15001).GetDescendant<PerRoundCashBonusTowerModel>().Duplicate();
         }
         else
         {
-            yield return GetSacrificeEffect(SunTemple, 45001).GetDescendant<PerRoundCashBonusTowerModel>().Duplicate();
+            yield return GetSacrificeEffect(SunTemple, 40001).GetDescendant<PerRoundCashBonusTowerModel>().Duplicate();
         }
 
-        yield return GetSacrificeEffect(SunTemple, 45001).GetDescendant<RateSupportModel>().FixedSacSupport();
+        yield return GetSacrificeEffect(SunTemple, 40001).GetDescendant<RateSupportModel>().FixedSacSupport();
         yield return GetSacrificeEffect(SunTemple, 50001).GetDescendant<DamageSupportModel>().FixedSacSupport();
     }
 }

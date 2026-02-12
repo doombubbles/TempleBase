@@ -15,8 +15,8 @@ public class Support5 : TempleBaseSacAttack
     {
         yield return GetSacrificeEffect(SunTemple, 30001).GetDescendant<PierceSupportModel>().FixedSacSupport();
         yield return GetSacrificeEffect(SunTemple, 30001).GetDescendant<RangeSupportModel>().FixedSacSupport();
-        yield return GetSacrificeEffect(SunTemple, 45001).GetDescendant<PerRoundCashBonusTowerModel>().Duplicate();
-        yield return GetSacrificeEffect(SunTemple, 45001).GetDescendant<RateSupportModel>().FixedSacSupport();
+        yield return GetSacrificeEffect(SunTemple, 40001).GetDescendant<PerRoundCashBonusTowerModel>().Duplicate();
+        yield return GetSacrificeEffect(SunTemple, 40001).GetDescendant<RateSupportModel>().FixedSacSupport();
         yield return GetSacrificeEffect(SunTemple, 50001).GetDescendant<DamageSupportModel>().FixedSacSupport();
 
         
@@ -24,9 +24,9 @@ public class Support5 : TempleBaseSacAttack
         yield return GetSacrificeEffect(SunGod, 30001).GetDescendant<RangeSupportModel>().FixedSacSupport();
         if (!TempleBaseMod.NerfedIncome)
         {
-            yield return GetSacrificeEffect(SunGod, 45001).GetDescendant<PerRoundCashBonusTowerModel>().Duplicate();
+            yield return GetSacrificeEffect(SunGod, 40001).GetDescendant<PerRoundCashBonusTowerModel>().Duplicate();
         }
-        yield return GetSacrificeEffect(SunGod, 45001).GetDescendant<RateSupportModel>().FixedSacSupport();
+        yield return GetSacrificeEffect(SunGod, 40001).GetDescendant<RateSupportModel>().FixedSacSupport();
         yield return GetSacrificeEffect(SunGod, 50001).GetDescendant<DamageSupportModel>().FixedSacSupport();
     }
 }

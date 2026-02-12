@@ -22,7 +22,7 @@ public class Support3 : TempleBaseSacAttack
         }
         else
         {
-            yield return GetSacrificeEffect(SunTemple, 25001).GetDescendant<PerRoundCashBonusTowerModel>().Duplicate();
+            yield return GetSacrificeEffect(SunTemple, 15001).GetDescendant<PerRoundCashBonusTowerModel>().Duplicate();
         }
     }
 }
