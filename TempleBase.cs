@@ -57,12 +57,19 @@ public class TempleBase : ModTower
         towerModel.RemoveBehavior<TransformTowerXpModel>();
     }
 
-    public static AddMakeshiftAreaModel GetAreaModel() => new("AddMakeshiftAreaModel_", new Vector3[]
-        {
-            new(-Width, -Width, Height), new(Width, -Width, Height), new(Width, Width, Height),
-            new(-Width, Width, Height)
-        }, AreaType.land, new[] { "small", "medium", "large", "XL" }, 0, true, new string[] { }, true,
-        null, true);
+    public static AddMakeshiftAreaModel GetAreaModel() => AddMakeshiftAreaModel.Create(new()
+    {
+        points =
+        [
+            new(-Width, -Width, Height), new(Width, -Width, Height),
+            new(Width, Width, Height), new(-Width, Width, Height)
+        ],
+        newAreaType = AreaType.land,
+        filterInTowerSizes = ["small", "medium", "large", "XL"],
+        ignoreZAxisTowerCollision = true,
+        destroyTowersOnAreaWhenSold = true,
+        dontDestroyTowersWhenAreaChanges = true
+    });
 
     public override bool IsValidCrosspath(int[] tiers) =>
         ModHelper.HasMod("UltimateCrosspathing") || base.IsValidCrosspath(tiers);

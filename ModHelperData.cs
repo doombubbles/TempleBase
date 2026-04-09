@@ -2,8 +2,8 @@ namespace TempleBase;
 
 public static class ModHelperData
 {
-    public const string WorksOnVersion = "53.0";
-    public const string Version = "1.1.12";
+    public const string WorksOnVersion = "54.0";
+    public const string Version = "1.1.13";
     public const string Name = "Temple Base";
 
     public const string Description = "Adds in the Temple Base, a tower that lets you place another tower on top of it to power it up like a Sun Temple.";
