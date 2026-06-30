@@ -18,6 +18,7 @@ using TempleBase.SacrificeAttacks;
 
 [assembly: MelonInfo(typeof(TempleBaseMod), ModHelperData.Name, ModHelperData.Version, ModHelperData.RepoOwner)]
 [assembly: MelonGame("Ninja Kiwi", "BloonsTD6")]
+[assembly: MelonGame("Ninja Kiwi", "BloonsTD6-Epic")]
 
 namespace TempleBase;
 

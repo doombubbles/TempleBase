@@ -1,0 +1,31 @@
+[package]
+name = "TempleBase"
+namespace = "doombubbles"
+description = "Adds in the Temple Base, a tower that lets you place another tower on top of it to power it up like a Sun Temple."
+websiteUrl = "https://github.com/doombubbles/TempleBase"
+
+[package.dependencies]
+LavaGang-MelonLoader = "0.7.3"
+doombubbles-Btd6ModHelper = "3.6.5"
+
+[build]
+icon = "./TempleBase.png"
+readme = "./README.md"
+outdir = "bin"
+
+[[build.copy]]
+source = "./bin/Release/TempleBase.dll"
+target = "TempleBase.dll"
+
+[[build.copy]]
+source = "./CHANGELOG.md"
+target = "./CHANGELOG.md"
+
+[[build.copy]]
+source = "./LICENSE"
+target = "./LICENSE"
+
+[publish]
+repository = "https://thunderstore.io"
+communities = ["bloons-td-6"]
+categories = ["mods"]
