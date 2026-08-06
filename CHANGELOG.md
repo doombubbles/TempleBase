@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.1.15] - 2026-08-06
+
 - Fixed possible tower placement crash
 
 ## [1.1.14] - 2026-08-06
@@ -77,7 +79,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - Initial Release
 
-[unreleased]: https://github.com/doombubbles/TempleBase/compare/1.1.14...HEAD
+[unreleased]: https://github.com/doombubbles/TempleBase/compare/1.1.15...HEAD
+[1.1.15]: https://github.com/doombubbles/TempleBase/compare/1.1.14...1.1.15
 [1.1.14]: https://github.com/doombubbles/TempleBase/compare/1.1.13...1.1.14
 [1.1.13]: https://github.com/doombubbles/TempleBase/compare/1.1.12...1.1.13
 [1.1.12]: https://github.com/doombubbles/TempleBase/compare/1.1.11...1.1.12
