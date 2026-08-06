@@ -13,6 +13,7 @@ using BTD_Mod_Helper.Api.ModOptions;
 using BTD_Mod_Helper.Extensions;
 using Il2CppAssets.Scripts.Models.TowerSets;
 using Il2CppAssets.Scripts.Simulation.SMath;
+using Il2CppSystem.IO;
 using TempleBase;
 using TempleBase.SacrificeAttacks;
 
@@ -52,7 +53,7 @@ public class TempleBaseMod : BloonsTD6Mod
         if (simulation == null) return;
 
         var templeBases = simulation.factory.Get<Tower>()
-            .ToList()
+            .ToArray()
             .Where(model => model.towerModel.GetModTower() is TempleBase);
 
         foreach (var tower in templeBases)
