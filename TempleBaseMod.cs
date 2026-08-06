@@ -51,7 +51,7 @@ public class TempleBaseMod : BloonsTD6Mod
         var simulation = InGame.instance.bridge?.Simulation;
         if (simulation == null) return;
 
-        var templeBases = simulation.factory.GetUncast<Tower>()
+        var templeBases = simulation.factory.Get<Tower>()
             .ToList()
             .Where(model => model.towerModel.GetModTower() is TempleBase);
 

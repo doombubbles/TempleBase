@@ -86,7 +86,7 @@ public abstract class TempleBaseSacAttack : ModContent
     protected static void OnUpdate(Tower tower)
     {
         var simulation = InGame.instance.bridge.Simulation;
-        simulation.factory.GetUncast<Tower>().ForEach(t =>
+        simulation.factory.Get<Tower>().ForEach(t =>
         {
             if (t.ParentId == tower.Id)
             {
