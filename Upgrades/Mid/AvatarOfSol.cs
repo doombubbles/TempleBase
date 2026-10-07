@@ -36,7 +36,7 @@ public class AvatarOfSol : TempleBaseUpgrade
     public override void ApplyUpgrade(TowerModel towerModel)
     {
         var activate = new ActivateRangeSupportZoneModel($"ActivateRangeSupportZoneModel_{Id}", Id, true, 0, 65,
-            20, 99, false, Duration, new Il2CppReferenceArray<TowerFilterModel>(0));
+            20, 99, false, Duration, new Il2CppReferenceArray<TowerFilterModel>(0), useTowerRange: false);
 
         towerModel.AddBehavior(new AbilityHelper(Name)
         {

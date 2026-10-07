@@ -42,7 +42,7 @@ public abstract class TempleBaseSacAttack : ModContent
             }
 
             towerModel.RemoveBehavior(existing);
-            
+
             existing = towerModel.behaviors.FirstOrDefault(model => model.name.Contains(Id));
         }
 
@@ -86,13 +86,23 @@ public abstract class TempleBaseSacAttack : ModContent
     protected static void OnUpdate(Tower tower)
     {
         var simulation = InGame.instance.bridge.Simulation;
-        simulation.factory.Get<Tower>().ForEach(t =>
+
+        var enumerator = simulation.factory.GetUncast<Tower>().GetEnumerator();
+        try
         {
-            if (t.ParentId == tower.Id)
+            while (enumerator.MoveNext())
             {
-                simulation.DestroyTower(t, t.owner);
+                var t = enumerator._current;
+                if (t.ParentId == tower.Id)
+                {
+                    simulation.DestroyTower(t, t.owner);
+                }
             }
-        });
+        }
+        finally
+        {
+            enumerator.Dispose();
+        }
     }
 
     protected static TowerModel SunTemple => Game.instance.model.GetTower(TowerType.SuperMonkey, 4);
