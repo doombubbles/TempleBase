@@ -15,7 +15,7 @@ public class LightOnCash : TempleBaseUpgrade
     public override void ApplyUpgrade(TowerModel towerModel)
     {
         var buffIcon = GetInstance<TempleBaseBuffIcon>();
-        var discount = new DiscountZoneModel("", .05f, 1, Id, false, 5, 0, buffIcon.Icon, buffIcon.Id, "", "", false,
+        var discount = new DiscountZoneModel("", .05f, 1, Id, false, 5, 0, buffIcon.Icon, buffIcon.Id, "", "", null, false,
             false);
         towerModel.AddBehavior(discount);
     }

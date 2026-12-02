@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.1.17] - 2026-12-01
+
+- Fixed for BTD6 v58
+
 ## [1.1.16] - 2026-10-06
 
 - Fixed for BTD6 v57
@@ -84,7 +88,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - Initial Release
 
-[unreleased]: https://github.com/doombubbles/TempleBase/compare/1.1.16...HEAD
+[unreleased]: https://github.com/doombubbles/TempleBase/compare/1.1.17...HEAD
+[1.1.17]: https://github.com/doombubbles/TempleBase/compare/1.1.16...1.1.17
 [1.1.16]: https://github.com/doombubbles/TempleBase/compare/1.1.15...1.1.16
 [1.1.15]: https://github.com/doombubbles/TempleBase/compare/1.1.14...1.1.15
 [1.1.14]: https://github.com/doombubbles/TempleBase/compare/1.1.13...1.1.14
